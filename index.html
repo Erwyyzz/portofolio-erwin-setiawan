@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Erwin Setiawan | Fullstack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ===== PARTICLE CANVAS ===== -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">&lt;Erwin<span>Dev</span>/&gt;</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#skill">Skill</a></li>
+                <li><a href="#proyek">Proyek</a></li>
+                <li><a href="#sertifikat">Sertifikat</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Halo, Saya <span class="highlight">Erwin</span></h1>
+                    <div class="typing-wrap">
+                        <span id="typed-text"></span><span class="cursor"></span>
+                    </div>
+                    <p>Fullstack Developer • Frontend Enthusiast • UI/UX Designer • ML Explorer. Membangun solusi digital dengan kode dan kreativitas.</p>
+                    <div class="hero-badges">
+                        <span class="badge">React</span>
+                        <span class="badge">Laravel</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">Docker</span>
+                    </div>
+                    <div class="hero-btns">
+                        <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+                        <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+                    </div>
+                </div>
+                <div class="hero-avatar">
+                    <div class="avatar-box">
+                        <div class="ring"></div>
+                        <img src="pp bulat erein ganteng.png" alt="Erwin Setiawan" class="avatar-img" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TENTANG ===== -->
+    <section id="tentang">
+        <div class="container">
+            <h2 class="section-title reveal">Tentang <span class="highlight">Saya</span></h2>
+            <p class="section-sub reveal">Siapa di balik layar?</p>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>Saya <strong>Erwin Setiawan</strong>, lahir 08 September 2008. Seorang Fullstack Developer yang fokus pada Frontend, UI/UX, dan Machine Learning. Saya percaya bahwa kode yang baik adalah kode yang menyenangkan untuk digunakan dan dilihat.</p>
+                    <p>Saat ini saya aktif mengembangkan proyek-proyek berbasis web dengan <strong>Laravel, React, Next.js</strong>, serta eksplorasi di bidang AI/ML. Saya juga memiliki 5 sertifikat di bidang IT yang menjadi bukti komitmen saya untuk terus belajar.</p>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <div class="number">2+</div>
+                        <div class="label">Tahun Belajar</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">5</div>
+                        <div class="label">Sertifikat IT</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">10+</div>
+                        <div class="label">Proyek Selesai</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILL ===== -->
+    <section id="skill" style="background: rgba(30,144,255,0.02);">
+        <div class="container">
+            <h2 class="section-title reveal">Tech <span class="highlight">Stack</span></h2>
+            <p class="section-sub reveal">Tools & teknologi yang saya kuasai</p>
+            <div class="skills-grid reveal">
+                <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                <div class="skill-item"><i class="fab fa-php"></i><span>PHP</span></div>
+                <div class="skill-item"><i class="fab fa-laravel"></i><span>Laravel</span></div>
+                <div class="skill-item"><i class="fab fa-react"></i><span>React</span></div>
+                <div class="skill-item"><i class="fab fa-node-js"></i><span>Next.js</span></div>
+                <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+                <div class="skill-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+                <div class="skill-item"><i class="fab fa-docker"></i><span>Docker</span></div>
+                <div class="skill-item"><i class="fas fa-paint-brush"></i><span>UI/UX</span></div>
+                <div class="skill-item"><i class="fas fa-brain"></i><span>ML</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROYEK ===== -->
+    <section id="proyek">
+        <div class="container">
+            <h2 class="section-title reveal">Proyek <span class="highlight">Unggulan</span></h2>
+            <p class="section-sub reveal">Beberapa karya yang sudah saya bangun</p>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-soap"></i></div>
+                    <h3>Laundry7Clean</h3>
+                    <p>Platform manajemen laundry berbasis web dengan fitur order, tracking, dan dashboard admin.</p>
+                    <div class="tech">
+                        <span>Laravel</span>
+                        <span>MySQL</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-code"></i></div>
+                    <h3>Portfolio Next.js</h3>
+                    <p>Portfolio pribadi modern dengan Next.js, Tailwind CSS, dan animasi interaktif.</p>
+                    <div class="tech">
+                        <span>Next.js</span>
+                        <span>Tailwind</span>
+                        <span>Framer</span>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <div class="icon"><i class="fas fa-robot"></i></div>
+                    <h3>ML Sentiment Analyzer</h3>
+                    <p>Analisis sentimen berbasis machine learning untuk klasifikasi teks positif/negatif.</p>
+                    <div class="tech">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>Flask</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERTIFIKAT ===== -->
+    <section id="sertifikat" style="background: rgba(30,144,255,0.02);">
+        <div class="container">
+            <h2 class="section-title reveal">Sertifikat <span class="highlight">IT</span></h2>
+            <p class="section-sub reveal">5 sertifikat yang membuktikan perjalanan belajarku</p>
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Web Development</h4>
+                    <p>Dicoding • 2024</p>
+                </div>
+                <div class="cert-card reveal">
+                    <i class="fas fa-certificate"></i>
+                    <h4>JavaScript Expert</h4>
+                    <p>FreeCodeCamp • 2024</p>
+                </div>
+                <div class="cert-card reveal">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Laravel Framework</h4>
+                    <p>BuildWithAngga • 2025</p>
+                </div>
+                <div class="cert-card reveal">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Machine Learning</h4>
+                    <p>Google Developer • 2025</p>
+                </div>
+                <div class="cert-card reveal">
+                    <i class="fas fa-certificate"></i>
+                    <h4>UI/UX Design</h4>
+                    <p>BINUS • 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== KONTAK ===== -->
+    <section id="kontak">
+        <div class="container">
+            <h2 class="section-title reveal">Hubungi <span class="highlight">Saya</span></h2>
+            <p class="section-sub reveal">Ada pertanyaan atau kolaborasi? Yuk, ngobrol!</p>
+            <div class="contact-wrap">
+                <div class="contact-info reveal">
+                    <h3>Mari Terhubung</h3>
+                    <p>Saya selalu terbuka untuk diskusi, proyek menarik, atau sekadar bertukar cerita seputar teknologi.</p>
+                    <div class="contact-social">
+                        <a href="https://www.instagram.com/erwinstwannn?igsh=NmM4bm4xZTJmNmhk" target="_blank"><i class="fab fa-instagram"></i></a>                 
+                        <a href="https://github.com/Erwyyzz/" target="_blank"><i class="fab fa-github"></i></a>
+                        <!-- <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a> -->
+                    </div>
+                </div>
+                <form class="contact-form reveal" id="contactForm">
+                    <input type="text" placeholder="Nama Lengkap" required />
+                    <input type="email" placeholder="Email Aktif" required />
+                    <input type="text" placeholder="Subjek" />
+                    <textarea rows="4" placeholder="Pesan kamu..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Erwin Setiawan • Dibuat dengan <span class="heart">❤</span> dan matcha ☕</p>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // ========================
+        // 1. PARTICLE SYSTEM
+        // ========================
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let particles = [];
+        let w, h;
+
+        function resize() {
+            w = canvas.width = window.innerWidth;
+            h = canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * w;
+                this.y = Math.random() * h;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = (Math.random() - 0.5) * 0.6;
+                this.speedY = (Math.random() - 0.5) * 0.6;
+                this.opacity = Math.random() * 0.6 + 0.2;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x < 0 || this.x > w) this.speedX *= -1;
+                if (this.y < 0 || this.y > h) this.speedY *= -1;
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(30, 144, 255, ${this.opacity})`;
+                ctx.fill();
+            }
+        }
+
+        function initParticles(count = 100) {
+            particles = [];
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        }
+        initParticles();
+
+        function connectParticles() {
+            for (let a = 0; a < particles.length; a++) {
+                for (let b = a + 1; b < particles.length; b++) {
+                    const dx = particles[a].x - particles[b].x;
+                    const dy = particles[a].y - particles[b].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < 140) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[a].x, particles[a].y);
+                        ctx.lineTo(particles[b].x, particles[b].y);
+                        ctx.strokeStyle = `rgba(30, 144, 255, ${0.08 * (1 - dist / 140)})`;
+                        ctx.lineWidth = 0.6;
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, w, h);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            connectParticles();
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+
+        // ========================
+        // 2. TYPING EFFECT
+        // ========================
+        const roles = [
+            'Fullstack Developer',
+            'Frontend Enthusiast',
+            'UI/UX Designer',
+            'ML Explorer'
+        ];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typedSpan = document.getElementById('typed-text');
+
+        function typeEffect() {
+            const current = roles[roleIndex];
+            if (!isDeleting) {
+                typedSpan.textContent = current.slice(0, charIndex + 1);
+                charIndex++;
+                if (charIndex === current.length) {
+                    isDeleting = true;
+                    setTimeout(typeEffect, 2500);
+                    return;
+                }
+                setTimeout(typeEffect, 100);
+            } else {
+                typedSpan.textContent = current.slice(0, charIndex - 1);
+                charIndex--;
+                if (charIndex === 0) {
+                    isDeleting = false;
+                    roleIndex = (roleIndex + 1) % roles.length;
+                    setTimeout(typeEffect, 400);
+                    return;
+                }
+                setTimeout(typeEffect, 40);
+            }
+        }
+        typeEffect();
+
+        // ========================
+        // 3. SCROLL REVEAL
+        // ========================
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ========================
+        // 4. HAMBURGER MENU
+        // ========================
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Tutup menu saat klik link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // ========================
+        // 5. FORM KONTAK
+        // ========================
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('.btn');
+            const original = btn.textContent;
+            btn.textContent = 'Terkirim! ✅';
+            btn.style.opacity = '0.7';
+            setTimeout(() => {
+                btn.textContent = original;
+                btn.style.opacity = '1';
+                this.reset();
+            }, 2500);
+        });
+
+        // ========================
+        // 6. SET LINK IG (sesuai request)
+        // ========================
+        // Ganti URL di bawah dengan link IG kamu
+        document.getElementById('igLink').href = 'https://www.instagram.com/erwinsetiawan_08/';
+        // atau kalau mau diisi manual di VS Code, tinggal ubah href di HTML-nya aja.
+
+        // ========================
+        // 7. NAVBAR SCROLL EFFECT
+        // ========================
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(11, 14, 26, 0.9)';
+                navbar.style.borderBottom = '1px solid rgba(30,144,255,0.2)';
+            } else {
+                navbar.style.background = 'rgba(11, 14, 26, 0.75)';
+                navbar.style.borderBottom = '1px solid rgba(30,144,255,0.15)';
+            }
+        });
+
+        console.log('🚀 Portfolio Erwin Setiawan siap!');
+        console.log('📌 Jangan lupa ganti link IG di #igLink ya!');
+    </script>
+
+</body>
+</html>
